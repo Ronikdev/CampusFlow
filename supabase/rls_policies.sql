@@ -1,0 +1,1 @@
+-- Politiques de sécurité Row Level Security (RLS)

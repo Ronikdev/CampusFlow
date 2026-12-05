@@ -1,0 +1,1 @@
+-- Schéma complet des 6 tables (users, courses_td, lessons, enrollments, progress, announcements)

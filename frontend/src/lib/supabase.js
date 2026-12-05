@@ -1,0 +1,1 @@
+// Client Supabase côté navigateur

@@ -1,0 +1,1 @@
+-- Données de test initiales (facultés UL, TD exemples)
