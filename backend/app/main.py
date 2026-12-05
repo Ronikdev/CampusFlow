@@ -1,5 +1,7 @@
 from fastapi import FastAPI
 from fastapi.middleware.cors import CORSMiddleware
+from app.api.routes import courses
+from app.api.routes import announcements, auth, courses, progress
 
 app = FastAPI(title="API SaaS TD - Université de Lomé", version="1.0.0")
 
@@ -11,7 +13,14 @@ app.add_middleware(
     allow_headers=["*"],
 )
 
+app.include_router(auth.router)
+app.include_router(courses.router)
+app.include_router(progress.router)
+app.include_router(announcements.router)
+
 
 @app.get("/health")
 def health_check():
     return {"status": "ok", "version": "1.0.0"}
+
+app.include_router(courses.router)
